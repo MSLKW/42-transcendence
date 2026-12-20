@@ -17,7 +17,7 @@ export enum CardRank {
 	Two,
 	Unknown
 }
-
+// im gay lol
 export enum CardSuit {
 	Diamond,
 	Club,
